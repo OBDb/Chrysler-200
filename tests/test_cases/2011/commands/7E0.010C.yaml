@@ -4,8 +4,8 @@ test_cases:
     RPM: 639
   response: 7E804410C09FC
 - expected_values:
-    RPM: 1536
-  response: 7E804410C1800
+    RPM: 640
+  response: 7E804410C0A00
 - expected_values:
     RPM: 4086
   response: 7E804410C3FD8

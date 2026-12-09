@@ -6,17 +6,17 @@ test_cases:
     18DAF1100441311B85
     18DAF1180441312008
 - expected_values:
-    CLR_DIST: 8267
-  response: |-
-    18DAF1100441311BCF
-    18DAF118044131204B
-- expected_values:
     CLR_DIST: 8369
   response: |-
     18DAF1100441311C38
     18DAF11804413120B1
 - expected_values:
-    CLR_DIST: 8500
+    CLR_DIST: 8511
   response: |-
-    18DAF1100441311CC1
-    18DAF1180441312134
+    18DAF1100441311CD2
+    18DAF118044131213F
+- expected_values:
+    CLR_DIST: 8512
+  response: |-
+    18DAF1100441311CD2
+    18DAF1180441312140

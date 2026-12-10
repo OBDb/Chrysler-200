@@ -11,12 +11,12 @@ test_cases:
     18DAF1100441311C38
     18DAF11804413120B1
 - expected_values:
-    CLR_DIST: 8511
-  response: |-
-    18DAF1100441311CD2
-    18DAF118044131213F
-- expected_values:
     CLR_DIST: 8512
   response: |-
     18DAF1100441311CD2
     18DAF1180441312140
+- expected_values:
+    CLR_DIST: 8513
+  response: |-
+    18DAF1100441311CD4
+    18DAF1180441312141

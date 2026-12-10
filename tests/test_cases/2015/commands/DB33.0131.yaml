@@ -18,5 +18,5 @@ test_cases:
 - expected_values:
     CLR_DIST: 8513
   response: |-
-    18DAF1100441311CD4
+    18DAF1100441311CD6
     18DAF1180441312141
